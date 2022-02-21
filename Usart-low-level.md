@@ -1,0 +1,4 @@
+- initialiseren van de uart ports
+- zend functie om data te verzenden Tx
+- recieve functie om de data te revieve 
+- 
